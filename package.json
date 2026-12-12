@@ -78,7 +78,7 @@
     "webpack-dev-middleware": "7.4.6",
     "webpack-dev-server": "5.2.6",
     "webpackbar": "7.0.0",
-    "websocket-driver": "0.7.5",
+    "websocket-driver": "0.8.3",
     "ws": "8.21.0"
   },
   "engines": {
